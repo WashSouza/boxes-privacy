@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Política de Privacidade — Boxes</title>
-  <meta name="description" content="Política de Privacidade do jogo Boxes (RawData Labs)." />
+  <meta name="description" content="Política de Privacidade do jogo Boxes (Raw Data Labs)." />
   <style>
     :root{--bg:#0b0f19;--card:#121a2b;--text:#e8eefc;--muted:#b9c3dd;--accent:#66a6ff}
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:linear-gradient(180deg,#0b0f19,#070a12);color:var(--text)}
@@ -12,8 +12,10 @@
     .card{background:rgba(18,26,43,.92);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
     h1{margin:0 0 8px;font-size:28px}
     .sub{color:var(--muted);margin:0 0 22px}
-    h2{margin:22px 0 10px;font-size:18px}
-    p,li{line-height:1.6;color:var(--text)}
+    h2{margin:26px 0 10px;font-size:18px}
+    h3{margin:16px 0 8px;font-size:15px;color:var(--muted);font-weight:600}
+    p,li{line-height:1.65;color:var(--text)}
+    ul{padding-left:1.2em}
     .muted{color:var(--muted)}
     a{color:var(--accent)}
     code{background:rgba(255,255,255,.08);padding:2px 6px;border-radius:8px}
@@ -24,57 +26,193 @@
   <div class="wrap">
     <div class="card">
       <h1>Política de Privacidade — Boxes</h1>
-      <p class="sub"><strong>Última atualização:</strong> 14 de fevereiro de 2026</p>
+      <p class="sub"><strong>Última atualização:</strong> 9 de agosto de 2026</p>
 
-      <p>O aplicativo <strong>Boxes</strong>, desenvolvido por <strong>RawData Labs</strong>, valoriza a privacidade dos usuários e está comprometido em proteger seus dados. Esta Política de Privacidade explica como as informações são coletadas, utilizadas e protegidas.</p>
-
-      <h2>1. Informações coletadas</h2>
-      <p>O aplicativo pode coletar as seguintes informações:</p>
-      <ul>
-        <li><strong>Informações coletadas automaticamente:</strong> modelo do dispositivo, sistema operacional, idioma, dados de uso/desempenho e identificadores de publicidade (por exemplo, Google Advertising ID), quando aplicável.</li>
-        <li><strong>Dados para ranking online:</strong> nome/apelido escolhido pelo jogador, pontuação, data/hora da partida e um identificador anônimo para manter o ranking.</li>
-      </ul>
-
-      <h2>2. Como usamos as informações</h2>
-      <ul>
-        <li>Exibir anúncios personalizados ou não personalizados</li>
-        <li>Manter e exibir o ranking online</li>
-        <li>Melhorar a experiência do usuário, corrigir erros e analisar desempenho</li>
-      </ul>
-
-      <h2>3. Publicidade (Google AdMob)</h2>
-      <p>O aplicativo utiliza serviços de publicidade do Google (ex.: <strong>AdMob</strong>). Esses serviços podem coletar e usar dados para exibir anúncios. Saiba mais na política do Google:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
+      <p>
+        O aplicativo <strong>Boxes</strong> (Android e, quando disponível, iOS),
+        publicado sob a marca <strong>Raw Data Labs</strong>
+        (pacote / bundle ID <code>com.rawdatalabs.boxes</code>),
+        descreve nesta Política como tratamos dados pessoais e informações do dispositivo.
+      </p>
+      <p class="muted">
+        Ao usar o Boxes, você concorda com esta Política. Em regiões com requisitos de
+        consentimento (por exemplo, EEA/UK), o formulário de privacidade de anúncios
+        (UMP) e, no iOS, o pedido de App Tracking Transparency (ATT) podem ser
+        apresentados antes de anúncios personalizados.
       </p>
 
-      <h2>4. Compartilhamento de dados</h2>
-      <p>O aplicativo não vende dados pessoais. Os dados podem ser compartilhados apenas com:</p>
+      <h2>1. Controlador e contato</h2>
+      <p>
+        O tratamento é feito por <strong>Raw Data Labs</strong>.
+        Dúvidas, pedidos LGPD/GDPR ou exclusão de dados:
+        <a href="mailto:rawdlabs@gmail.com">rawdlabs@gmail.com</a>.
+      </p>
+      <p class="muted">
+        Na App Store, contas Individual da Apple podem exibir o nome civil do
+        desenvolvedor como “vendedor”; a marca do produto permanece Boxes / Raw Data Labs.
+      </p>
+
+      <h2>2. Dados que podemos tratar</h2>
+      <p>Dependendo da plataforma e das permissões concedidas, podemos tratar:</p>
+
+      <h3>2.1 Dados do dispositivo e uso</h3>
       <ul>
-        <li><strong>Google (AdMob)</strong>, para fins de publicidade</li>
-        <li><strong>Servidor do ranking</strong>, exclusivamente para registrar e exibir pontuações</li>
+        <li>Modelo, sistema operacional, idioma, versão do app</li>
+        <li>Eventos de uso do jogo (ex.: abertura do app, fim de partida, uso de anúncio premiado)</li>
+        <li>Dados técnicos de desempenho e, no Android quando ativo, relatórios de falha (Crashlytics)</li>
+        <li>Identificadores de publicidade (Google Advertising ID no Android; IDFA no iOS), quando permitidos</li>
       </ul>
 
-      <h2>5. Retenção e remoção</h2>
-      <p>Os dados do ranking são mantidos enquanto forem necessários para a funcionalidade do ranking global. O usuário pode solicitar remoção do nome/apelido do ranking entrando em contato pelo e-mail abaixo.</p>
+      <h3>2.2 Conta e sincronização na nuvem</h3>
+      <ul>
+        <li>Identificador de autenticação Firebase (conta anônima e/ou vinculada a serviço de jogos)</li>
+        <li>No Android: vínculo com <strong>Google Play Games</strong> (ex.: ID de jogador), quando você entra com Play Games</li>
+        <li>No iOS (quando ativado): <strong>Sign in with Apple</strong> e/ou <strong>Game Center</strong></li>
+        <li>Progresso do jogo sincronizado (ex.: moedas, inventário de power-ups, recordes, missões, recompensa diária, níveis, conquistas internas, estado do desafio do dia, conclusão de tutorial)</li>
+        <li>Carimbo de última atividade e, no Android quando as notificações estiverem ativas, token de push (FCM)</li>
+      </ul>
 
-      <h2>6. Privacidade infantil</h2>
-      <p>O aplicativo não é direcionado especificamente a menores de 13 anos. Caso identifiquemos coleta inadvertida de dados de menores, tomaremos medidas para removê-los.</p>
+      <h3>2.3 Ranking e serviços de jogos</h3>
+      <ul>
+        <li>Pontuações e conquistas enviadas aos serviços da plataforma (Play Games / Game Center)</li>
+        <li>Nome/perfil público exibido por esses serviços (não pedimos um “apelido” próprio do Boxes além do que a plataforma fornecer)</li>
+      </ul>
 
-      <h2>7. Direitos do usuário (LGPD)</h2>
-      <p>Você pode solicitar acesso, correção ou exclusão de dados, além de informações sobre o tratamento, por meio do e-mail de contato.</p>
-
-      <h2>8. Segurança</h2>
-      <p>Adotamos medidas técnicas razoáveis para proteger as informações contra acesso não autorizado.</p>
-
-      <h2>9. Alterações</h2>
-      <p>Esta Política pode ser atualizada periodicamente. A versão mais recente ficará disponível nesta página.</p>
-
-      <h2>10. Contato</h2>
-      <p>Para dúvidas ou solicitações relacionadas à privacidade:<br/>
-        📧 <strong>rawdlabs@gmail.com</strong>
+      <h3>2.4 Dados armazenados só no aparelho</h3>
+      <p>
+        Preferências locais (som, vibração, tema), progresso e sessão de autenticação
+        podem ficar em armazenamento do app no dispositivo, além da cópia na nuvem quando houver sync.
       </p>
+
+      <h2>3. Finalidades</h2>
+      <ul>
+        <li>Operar o jogo e sincronizar progresso entre aparelhos da mesma conta</li>
+        <li>Exibir anúncios (incluindo premiados e intersticiais), personalizados ou não, conforme consentimento</li>
+        <li>Manter rankings e conquistas via serviços da plataforma</li>
+        <li>Enviar notificações de reengajamento (Android / FCM, quando autorizado)</li>
+        <li>Medir uso, estabilidade e melhorar o produto (Analytics / Crashlytics onde ativos)</li>
+        <li>Informar atualizações obrigatórias ou recomendadas (Remote Config)</li>
+        <li>Cumprir obrigações legais e responder a pedidos do titular</li>
+      </ul>
+
+      <h2>4. Serviços de terceiros</h2>
+      <p>Usamos provedores que tratam dados conforme as próprias políticas:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob</strong> (publicidade) —
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política Google</a>
+          ·
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Privacidade AdMob</a>
+        </li>
+        <li>
+          <strong>Google Firebase</strong> (Auth, Firestore, e no Android: Analytics, Crashlytics, Cloud Messaging) —
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidade Firebase</a>
+        </li>
+        <li>
+          <strong>Google Play Games Services</strong> (Android: login, ranking, conquistas) —
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política Google</a>
+        </li>
+        <li>
+          <strong>Apple</strong> (iOS, quando aplicável: App Store, Game Center, Sign in with Apple, ATT/IDFA) —
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Privacidade Apple</a>
+        </li>
+      </ul>
+      <p class="muted">
+        No iOS, Analytics/Crashlytics nativos e push podem ser ativados em versões futuras;
+        quando isso ocorrer, o tratamento seguirá esta Política e os rótulos de privacidade da App Store.
+      </p>
+
+      <h2>5. Publicidade, consentimento e ATT</h2>
+      <ul>
+        <li>Anúncios podem ser personalizados ou não personalizados.</li>
+        <li>Em regiões aplicáveis, usamos o <strong>User Messaging Platform (UMP)</strong> do Google para obter consentimento.</li>
+        <li>
+          No iOS, o sistema pode pedir autorização de rastreamento
+          (<strong>App Tracking Transparency</strong> para usar o identificador (IDFA) em anúncios mais relevantes.
+          Recusar o ATT não impede o uso do app; os anúncios podem ser menos personalizados.
+        </li>
+        <li>No Android, o app pode usar o Google Advertising ID, sujeito às configurações do dispositivo e políticas do Google.</li>
+      </ul>
+
+      <h2>6. Notificações (Android)</h2>
+      <p>
+        Com a sua permissão, podemos enviar notificações push (Firebase Cloud Messaging),
+        por exemplo lembretes de reengajamento. Você pode desativar nas definições do sistema.
+        No iOS, push só será usado se e quando essa função estiver ativada na versão publicada.
+      </p>
+
+      <h2>7. Compartilhamento</h2>
+      <p>Não vendemos dados pessoais. Compartilhamos dados apenas:</p>
+      <ul>
+        <li>Com os prestadores acima, na medida necessária às funções do app</li>
+        <li>Se exigido por lei ou ordem válida de autoridade</li>
+        <li>Com o seu consentimento, quando aplicável</li>
+      </ul>
+
+      <h2>8. Retenção</h2>
+      <ul>
+        <li><strong>Progresso na nuvem (Firestore):</strong> enquanto a conta/jogo estiver ativo ou até pedido de exclusão</li>
+        <li><strong>Tokens de push:</strong> enquanto úteis para entrega ou até serem substituídos/removidos</li>
+        <li><strong>Dados de anúncios e analytics dos provedores:</strong> conforme as políticas deles</li>
+        <li><strong>Dados só no aparelho:</strong> até desinstalação ou limpeza do app</li>
+      </ul>
+
+      <h2>9. Exclusão e outros direitos (LGPD / GDPR)</h2>
+      <p>Você pode solicitar:</p>
+      <ul>
+        <li>Acesso, correção ou exclusão dos dados que tratamos</li>
+        <li>Informações sobre o tratamento</li>
+        <li>Revogação de consentimentos de anúncios/rastreamento pelas definições do SO e pelos formulários de consentimento</li>
+      </ul>
+      <p>
+        Para excluir a conta e o progresso na nuvem associado ao Boxes, envie e-mail para
+        <a href="mailto:rawdlabs@gmail.com">rawdlabs@gmail.com</a>
+        com o assunto <strong>“Exclusão de dados — Boxes”</strong>, indicando a plataforma
+        (Android/iOS) e, se possível, o e-mail ou ID da conta Google/Apple usada no aparelho.
+        Responderemos em prazo razoável. Dados em rankings públicos dos serviços Google/Apple
+        também podem precisar ser geridos nas contas desses serviços.
+      </p>
+      <p class="muted">
+        Desinstalar o app remove dados locais, mas não apaga automaticamente a cópia na nuvem.
+      </p>
+
+      <h2>10. Crianças</h2>
+      <p>
+        O Boxes não é dirigido a menores de 13 anos (ou idade mínima equivalente na sua região).
+        Não recolhemos conscientemente dados de crianças. Se souber de coleta indevida,
+        contacte-nos para remoção. O consentimento de anúncios está configurado sem tag de
+        “menor de idade” por defeito; pais/responsáveis devem supervisionar o uso do dispositivo.
+      </p>
+
+      <h2>11. Transferências internacionais</h2>
+      <p>
+        Serviços como Google e Apple podem processar dados em servidores fora do Brasil.
+        Nesses casos, aplicam-se as salvaguardas e políticas desses provedores.
+      </p>
+
+      <h2>12. Segurança</h2>
+      <p>
+        Adotamos medidas razoáveis (incluindo controlo de acesso à nuvem por conta autenticada
+        e regras de segurança no Firestore). Nenhum sistema é 100% seguro.
+      </p>
+
+      <h2>13. Alterações</h2>
+      <p>
+        Podemos atualizar esta Política. A data no topo indica a versão vigente.
+        Alterações relevantes podem ser comunicadas no app ou nesta página:
+        <a href="https://washsouza.github.io/boxes-privacy">https://washsouza.github.io/boxes-privacy</a>.
+      </p>
+
+      <h2>14. Contato</h2>
+      <p>
+        Privacidade e exclusão de dados:<br />
+        <a href="mailto:rawdlabs@gmail.com"><strong>rawdlabs@gmail.com</strong></a>
+      </p>
+
+      <footer>
+        Boxes · Raw Data Labs · <code>com.rawdatalabs.boxes</code>
+      </footer>
     </div>
   </div>
 </body>
 </html>
-
